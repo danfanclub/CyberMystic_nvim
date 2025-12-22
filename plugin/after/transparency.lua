@@ -1,5 +1,5 @@
 -- transparent background (preserve foreground colors from theme)
-vim.api.nvim_set_hl(0, "Normal", { fg = "#ff5c8a", bg = "none" })
+vim.api.nvim_set_hl(0, "Normal", { bg = "none" })
 vim.api.nvim_set_hl(0, "NormalFloat", { bg = "none" })
 vim.api.nvim_set_hl(0, "FloatBorder", { bg = "none" })
 vim.api.nvim_set_hl(0, "Pmenu", { bg = "none" })
@@ -14,20 +14,6 @@ vim.api.nvim_set_hl(0, "TelescopeBorder", { bg = "none" })
 vim.api.nvim_set_hl(0, "TelescopeNormal", { bg = "none" })
 vim.api.nvim_set_hl(0, "TelescopePromptBorder", { bg = "none" })
 vim.api.nvim_set_hl(0, "TelescopePromptTitle", { bg = "none" })
-
--- transparent background for neotree (preserve theme colors)
-vim.api.nvim_set_hl(0, "NeoTreeNormal", { bg = "none" })
-vim.api.nvim_set_hl(0, "NeoTreeNormalNC", { bg = "none" })
-vim.api.nvim_set_hl(0, "NeoTreeVertSplit", { bg = "none" })
-vim.api.nvim_set_hl(0, "NeoTreeWinSeparator", { bg = "none" })
-vim.api.nvim_set_hl(0, "NeoTreeEndOfBuffer", { bg = "none" })
-
--- Preserve NeoTree colors from theme
-vim.api.nvim_set_hl(0, "NeoTreeDirectoryIcon", { fg = "#ffd93d", bg = "none" })
-vim.api.nvim_set_hl(0, "NeoTreeDirectoryName", { fg = "#ff9a56", bg = "none" })
-vim.api.nvim_set_hl(0, "NeoTreeFileIcon", { fg = "#f62d1c", bg = "none" })
-vim.api.nvim_set_hl(0, "NeoTreeFileName", { fg = "#8345b7", bg = "none" })
-vim.api.nvim_set_hl(0, "NeoTreeIndentMarker", { fg = "#9a6b9e", bg = "none" })
 
 -- transparent background for nvim-tree
 vim.api.nvim_set_hl(0, "NvimTreeNormal", { bg = "none" })
